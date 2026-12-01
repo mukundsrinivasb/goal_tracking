@@ -1,6 +1,6 @@
 # Latest G.S.P. Log
 
-# Entry - 2026-11-27
+# Entry - 2026-12-02
 
 ## Goals
 - Apply for 50 Software roles and 20 GIS roles (Target: December 2026).
@@ -23,12 +23,12 @@
 ## Plan
 | Task | Remarks |
 | :--- | :--- |
-|Shower,Coffee,breakfast @ 0700 | _add_remarks_ |
-|Work,Coles @ 0815 | _add_remarks_ |
-|UberEats @ 1800 | _add_remarks_ |
-|Dinner,Entertainment @ 2230 | _add_remarks_ |
-|Recod Malahari geetham with gamakas @ 2330 | _add_remarks_ |
+|Shower,Coffee @ 0900 | _add_remarks_ |
+|Cleaning,laundry @ 1030 | _add_remarks_ |
+|UberEats @ 1200 | _add_remarks_ |
+|Badminton @ 1630 | _add_remarks_ |
+|Job application,Salesforce @ 1830 | _add_remarks_ |
+|Music Class @ 2100 | _add_remarks_ |
+|Trolley token design @ 2135 | _add_remarks_ |
+|GoalTracking project @ 2235| _add_remarks_ |
 |Sleep @ 0130 | _add_remarks_ |
-
-## Number of days until reflection
-0
