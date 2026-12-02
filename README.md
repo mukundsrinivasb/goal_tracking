@@ -31,3 +31,6 @@
 |Trolley token design @ 0000 | _add_remarks_ |
 |GoalTracking project, close First Issue @ 0100| _add_remarks_ |
 |Sleep @ 0130 | _add_remarks_ |
+
+## Number of days until reflection
+28
