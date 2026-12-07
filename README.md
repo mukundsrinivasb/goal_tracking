@@ -1,11 +1,11 @@
 # Latest G.S.P. Log
 
-# Entry - 2026-12-03
+# Entry - 2026-12-08
 
 ## Goals
 - Apply for 50 Software roles and 20 GIS roles (Target: December 2026).
 - Graduate from the Masters of Computing (Target: December 2026).
-- Submit PR EOI (Target: December 2026).
+- Submit PR EOI (Target: January 2027).
 - Purchase M-size shirts & Size-32 Pants (Target: December 2026).
 - Apply for TR (Target: 16th December).
 - Get a drivers licence (Target: January 14th 2027)
@@ -23,14 +23,10 @@
 ## Plan
 | Task | Remarks |
 | :--- | :--- |
-|Shower,Meditation,Coffee,Breakfast @ 0900 | _add_remarks_ |
-|Folding Clothes @ 1030 | _add_remarks_ |
+|Shower,Meditation,Coffee @ 0900 | _add_remarks_ |
 |UberEats @ 1100 | _add_remarks_ |
-|Work,Coles @ 1530 | _add_remarks_ |
-|Job application,Salesforce @ 2300 | _add_remarks_ |
-|Trolley token design @ 0000 | _add_remarks_ |
-|GoalTracking project, close First Issue @ 0100| _add_remarks_ |
-|Sleep @ 0130 | _add_remarks_ |
-
-## Number of days until reflection
-28
+|Work, Coles @ 1700 | _add_remarks_ |
+|Cook Dinner @ 2300 | _add_remarks_ |
+|Practice next two bars of varaveena @ 0000 | _add_remarks_ |
+|GoalTracking project, work on issue 1 @ 0115| _add_remarks_ |
+|Sleep @ 0230 | _add_remarks_ |
