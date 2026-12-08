@@ -1,6 +1,6 @@
 # Latest G.S.P. Log
 
-# Entry - 2026-12-08
+# Entry - 2026-12-09
 
 ## Goals
 - Apply for 50 Software roles and 20 GIS roles (Target: December 2026).
@@ -14,22 +14,21 @@
 ## Strategy
 - Hanuman Chalisa 11 Times Every Day till I get my TR (Target: 16th December).
 - Speak with Agent regarding moving to perth (Target: 12th December).
-- Close 10 issues on the desk organizer (Target: 30th December).
+- Close 5 issues on the desk organizer (Target: 30th December).
 - Progress to assisted pullups r12 - r16 , 5 reps by (Target: 15th November)
-- Book a drivers test (Target: 27 Nov).
-- Buy A Macbook Air M5 with 24Gigs of RAM (Target: 30th December).
+- Book a drivers test (January 27).
+- Buy A Macbook Air M5 with 24Gigs of RAM (Target: 30th January).
 - Get a second job that gets me to 40+ Hours a week
 
 ## Plan
 | Task | Remarks |
 | :--- | :--- |
-|Shower,Meditation,Coffee @ 0900 | _add_remarks_ |
-|UberEats @ 1100 | _add_remarks_ |
-|Work, Coles @ 1700 | _add_remarks_ |
-|Cook Dinner @ 2300 | _add_remarks_ |
-|Practice next two bars of varaveena @ 0000 | _add_remarks_ |
+|Shower,Meditation,Coffee @ 1000 | _add_remarks_ |
+|Laundry (Washer), Room Cleaning @ 1100 | _add_remarks_ |
+|Work, UberEats @ 1200 | _add_remarks_ |
+|Laundry (Drier) @ 1430 | _add_remarks_ |
+|Clothes Folding,Badminton @ 1600 | _add_remarks_ |
+|UberEats @ 1900 | _add_remarks_ |
+|Practice next two bars of varaveena @ 2330 | _add_remarks_ |
 |GoalTracking project, work on issue 1 @ 0115| _add_remarks_ |
 |Sleep @ 0230 | _add_remarks_ |
-
-## Number of days until reflection
-23
