@@ -32,3 +32,6 @@
 |Practice next two bars of varaveena @ 2330 | _add_remarks_ |
 |GoalTracking project, work on issue 1 @ 0115| _add_remarks_ |
 |Sleep @ 0230 | _add_remarks_ |
+
+## Number of days until reflection
+22
