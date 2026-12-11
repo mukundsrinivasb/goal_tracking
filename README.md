@@ -1,6 +1,6 @@
 # Latest G.S.P. Log
 
-# Entry - 2026-12-11
+# Entry - 2026-12-12
 
 ## Goals
 - Apply for 50 Software roles and 20 GIS roles (Target: December 2026).
@@ -23,13 +23,10 @@
 ## Plan
 | Task | Remarks |
 | :--- | :--- |
-|Shower,Meditation @ 0900 | _add_remarks_ |
-|Clothes Folding,Coffee @ 1000 | _add_remarks_ |
-|Work, UberEats @ 1030 | _add_remarks_ |
-|Work, Coles @ 1345 | _add_remarks_ |
-|Practice next two bars of varaveena @ 2330 | _add_remarks_ |
+|Shower,Meditation,breakfast @ 0730 | _add_remarks_ |
+|Work, Coles @ 0915 | _add_remarks_ |
+|Work, UberEats @ 1800 | _add_remarks_ |
+|Purchase giftwrap and wrapper string @ 1800 | _add_remarks_ |
+|Practice next two bars of varaveena,wrap S's keepsake @ 2330 | _add_remarks_ |
 |GoalTracking project, work on issue 1 @ 0115| _add_remarks_ |
 |Sleep @ 0230 | _add_remarks_ |
-
-## Number of days until reflection
-20
