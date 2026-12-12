@@ -31,3 +31,6 @@
 |Practice Varaveena @ 2300 | _add_remarks_ |
 |Goal Tracking @ 0030 | _add_remarks_ |
 |Sleep @ 0130 | _add_remarks_ |
+
+## Number of days until reflection
+18
