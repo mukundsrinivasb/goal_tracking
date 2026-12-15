@@ -31,3 +31,6 @@
 |Badminton @ 1630 | _add_remarks_ |
 |Visit Div @ 1830 | _add_remarks_ |
 |Fill Appa visitor visa documentation - continuation @ 2100 | _add_remarks_ |
+
+## Number of days until reflection
+15
