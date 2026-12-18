@@ -1,6 +1,6 @@
 # Latest G.S.P. Log
 
-# Entry - 2026-12-16
+# Entry - 2026-12-19
 
 ## Goals
 - Apply for 10 Software roles and 10 GIS roles (Target: December 2026).
@@ -22,15 +22,11 @@
 ## Plan
 | Task | Remarks |
 | :--- | :--- |
-|Shower,Meditation,breakfast @ 0830 | _add_remarks_ |
-|Folding , Laundry , room clean @ 0930 | _add_remarks_ |
-|Purchase , giftwrap divs gift @ 1130 | _add_remarks_ |
-|Issue 5 Goal tracking @ 1330 | _add_remarks_ |
-|Music Class @ 1430 | _add_remarks_ |
-|Fill Appa visitor visa documentation @ 1530 | _add_remarks_ |
-|Badminton @ 1630 | _add_remarks_ |
-|Visit Div @ 1830 | _add_remarks_ |
-|Fill Appa visitor visa documentation - continuation @ 2100 | _add_remarks_ |
-
-## Number of days until reflection
-15
+|Shower, Meditation @ 0830 | _add_remarks_ |
+|UberEats @ 0930 | _add_remarks_ |
+|Badminton @ 1130 | _add_remarks_ |
+|UberEats @ 1530 | _add_remarks_ |
+|Fill Appa visitor visa documentation - continuation @ 2230 | _add_remarks_ |
+|Guitar Practice @ 2330 | _add_remarks_ |
+|Apply for a support role @ 0000 | _add_remarks_ |
+|Close Issue 5 on goal tracker @ 0100 | _add_remarks_ |
