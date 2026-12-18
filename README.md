@@ -30,3 +30,6 @@
 |Guitar Practice @ 2330 | _add_remarks_ |
 |Apply for a support role @ 0000 | _add_remarks_ |
 |Close Issue 5 on goal tracker @ 0100 | _add_remarks_ |
+
+## Number of days until reflection
+12
