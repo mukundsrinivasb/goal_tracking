@@ -1,4 +1,4 @@
-// 
+//
 #include "freertos/FreeRTOS.h"
 #include "freertos/task.h"
 #include "esp_wifi.h"
@@ -9,7 +9,6 @@
 
 #define WIFI_SSID CONFIG_ESP_WIFI_SSID
 #define WIFI_PASS CONFIG_ESP_WIFI_PASSWORD
-#define MAX_RETRY  5
 
 static const char *TAG = "wifi";
 static int s_retry = 0;
@@ -22,13 +21,10 @@ static void event_handler(void *arg, esp_event_base_t base,
 
     } else if (base == WIFI_EVENT && id == WIFI_EVENT_STA_DISCONNECTED) {
         atomic_store(&g_wifi_connected, false);
-        if (s_retry < MAX_RETRY) {
-            esp_wifi_connect();
-            s_retry++;
-            ESP_LOGI(TAG, "Retry %d/%d", s_retry, MAX_RETRY);
-        } else {
-            ESP_LOGE(TAG, "Connection failed.");
-        }
+        // Never give up: keep reconnecting so a router reboot or WiFi drop recovers on its own.
+        s_retry++;
+        ESP_LOGW(TAG, "Disconnected, reconnecting (attempt %d)", s_retry);
+        esp_wifi_connect();
 
     } else if (base == IP_EVENT && id == IP_EVENT_STA_GOT_IP) {
         ip_event_got_ip_t *event = (ip_event_got_ip_t *)data;

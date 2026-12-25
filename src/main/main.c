@@ -7,11 +7,13 @@
 #include "wifi.h"
 #include "led.h"
 #include "turso.h"
+#include "app_mqtt.h"
 #include "esp_sntp.h"
 #include <time.h>
 
 atomic_bool g_wifi_connected = false;
 atomic_bool g_tomorrow_plans_uploaded = false; // Controls the aggressive LED reminder
+atomic_bool g_mqtt_connected = false;          // Set by app_mqtt.c when the broker link is up
 
 static void initialize_sntp(void)
 {
@@ -45,14 +47,17 @@ void app_main(void)
 setenv("TZ", "AEST-10AEDT,M10.1.0,M4.1.0/3", 1);
 tzset();
 
+// Connect to the MQTT broker (needs valid time for TLS). Reconnects by itself.
+app_mqtt_start();
+
 // Main application loop: periodically checks plans during enforcement hours
 while (1) {
     time_t now;
     time(&now);
-    
+
     struct tm timeinfo;
     localtime_r(&now, &timeinfo);
-    
+
     // Only check tomorrow's plans between 11 PM (23) and 3 AM (3)
     bool is_check_window = (timeinfo.tm_hour >= 23 || timeinfo.tm_hour < 3);
 
@@ -64,13 +69,13 @@ while (1) {
             }
         struct tm tomorrow_info;
         localtime_r(&tomorrow_time, &tomorrow_info);
-        
+
         char tomorrow[12];
         strftime(tomorrow, sizeof(tomorrow), "%Y-%m-%d", &tomorrow_info);
 
         printf("Enforcement window active! Checking if tomorrow's plans (%s) are uploaded...\n", tomorrow);
         char* plans_for_tomorrow = get_plans(tomorrow);
-        
+
         if (plans_for_tomorrow != NULL) {
             if (strstr(plans_for_tomorrow, "No plans found") != NULL) {
                 printf("\n--- Schedule (%s) ---\nNo plans uploaded yet.\n------------------------\n", tomorrow);
@@ -81,13 +86,13 @@ while (1) {
             }
             free(plans_for_tomorrow);
         }
-        
+
         // Check second during the enforcement window
         vTaskDelay(pdMS_TO_TICKS(1000));
     } else {
         // Outside the enforcement window, ensure flag is clear and rest the task
         atomic_store(&g_tomorrow_plans_uploaded, true);
-        
+
         // Check less frequently outside the window (e.g., every 30 minutes)
         vTaskDelay(pdMS_TO_TICKS(30 * 60 * 1000));
     }
