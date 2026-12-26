@@ -33,3 +33,6 @@
 |Swap cars with DJ @ 2200 | _add_remarks_ |
 |Netflix @ 0000 | _add_remarks_ |
 |Sleep @ 0130 | _add_remarks_ |
+
+## Number of days until reflection
+4
