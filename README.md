@@ -1,9 +1,9 @@
 # Latest G.S.P. Log
 
-# Entry - 2026-12-19
+# Entry - 2026-12-27
 
 ## Goals
-- Apply for 10 Software roles and 10 GIS roles (Target: December 2026).
+- Apply for 3 Software roles and 3 GIS roles (Target: December 2026).
 - Submit PR EOI (Target: January 2027).
 - Purchase M-size shirts & Size-32 Pants (Target: December 2026).
 - Apply for TR (Target: 16th December).
@@ -17,19 +17,19 @@
 - Progress to assisted pullups r12 - r16 , 5 reps by (Target: 15th February)
 - Book a drivers test (January 27).
 - Buy A Macbook Air M5 with 24Gigs of RAM (Target: 30th January).
-- Get a second job that gets me to 40+ Hours a week
+- Sit the ArcGIS Pro Foundation exam , purchase everything necessary (ArcGIS pro personal use , fixing exam date).
+- Get a second job that gets me to 40+ Hours a week.
 
 ## Plan
 | Task | Remarks |
 | :--- | :--- |
-|Shower, Meditation @ 0830 | _add_remarks_ |
-|UberEats @ 0930 | _add_remarks_ |
-|Badminton @ 1130 | _add_remarks_ |
-|UberEats @ 1530 | _add_remarks_ |
-|Fill Appa visitor visa documentation - continuation @ 2230 | _add_remarks_ |
-|Guitar Practice @ 2330 | _add_remarks_ |
-|Apply for a support role @ 0000 | _add_remarks_ |
-|Close Issue 5 on goal tracker @ 0100 | _add_remarks_ |
-
-## Number of days until reflection
-12
+|Shower, Meditation @ 1030 | _add_remarks_ |
+|Music Practice @ 1130 | _add_remarks_ |
+|Goal Tracker , Issue 1 , Send last live time @ 1230 | _add_remarks_ |
+|English Exam Prep , Try practice test @ 1430 | _add_remarks_ |
+|Gym @ 1800 | _add_remarks_ |
+|Music Practice @ 1900 | _add_remarks_ |
+|Visit Div and Vik @ 2000 | _add_remarks_ |
+|Swap cars with DJ @ 2200 | _add_remarks_ |
+|Netflix @ 0000 | _add_remarks_ |
+|Sleep @ 0130 | _add_remarks_ |
