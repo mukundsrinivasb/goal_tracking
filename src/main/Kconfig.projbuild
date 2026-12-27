@@ -33,4 +33,9 @@ config DESK_MQTT_DEVICE_ID
 config DESK_MQTT_TOPIC_PREFIX
 	string "MQTT topic prefix"
 	default "deskorg"
+
+config DESK_MQTT_HEARTBEAT_SEC
+	int "Heartbeat interval (seconds)"
+	range 10 3600
+	default 60
 endmenu
