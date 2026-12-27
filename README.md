@@ -1,6 +1,6 @@
 # Latest G.S.P. Log
 
-# Entry - 2026-12-27
+# Entry - 2026-12-28
 
 ## Goals
 - Apply for 3 Software roles and 3 GIS roles (Target: December 2026).
@@ -23,16 +23,10 @@
 ## Plan
 | Task | Remarks |
 | :--- | :--- |
-|Shower, Meditation @ 1030 | _add_remarks_ |
-|Music Practice @ 1130 | _add_remarks_ |
-|Goal Tracker , Issue 1 , Send last live time @ 1230 | _add_remarks_ |
-|English Exam Prep , Try practice test @ 1430 | _add_remarks_ |
-|Gym @ 1800 | _add_remarks_ |
-|Music Practice @ 1900 | _add_remarks_ |
-|Visit Div and Vik @ 2000 | _add_remarks_ |
-|Swap cars with DJ @ 2200 | _add_remarks_ |
-|Netflix @ 0000 | _add_remarks_ |
+|Shower, Meditation @ 0630 | _add_remarks_ |
+|Work @ 0800 | _add_remarks_ |
+|UberEats @ 1800 | _add_remarks_ |
+|Apply for police check @ 2330 | _add_remarks_ |
+|Fill all pages and upload docs on Immi Portal @ 0030 | _add_remarks_ |
+|music practice, narumugaye and english note @ 0100 | _add_remarks_ |
 |Sleep @ 0130 | _add_remarks_ |
-
-## Number of days until reflection
-4
