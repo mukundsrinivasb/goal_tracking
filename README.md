@@ -31,3 +31,6 @@
 |Final Checks , Application finalization @ 0130 | _add_remarks_ |
 |music practice @ 0230 | _add_remarks_ |
 |Sleep @ 0300 | _add_remarks_ |
+
+## Number of days until reflection
+2
